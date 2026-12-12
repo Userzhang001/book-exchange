@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
+<title>素材准备总览</title><style>
+body{font-family:"Microsoft YaHei",sans-serif;background:#F7F4EC;color:#333;margin:0;padding:26px 30px;}
+h1{font-size:21px;color:#22443A;margin:0 0 4px;}
+.sub{font-size:13px;color:#7C8A83;margin-bottom:18px;}
+.tree{background:#fff;border:1px solid #E3DED2;border-radius:10px;padding:16px 20px;font-size:13.5px;line-height:1.95;color:#3B4A42;font-family:Consolas,monospace;}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:16px;}
+.item{background:#fff;border:1px solid #E3DED2;border-radius:10px;padding:12px;text-align:center;}
+.item .box{height:86px;border-radius:8px;display:flex;align-items:center;justify-content:center;margin-bottom:8px;overflow:hidden;}
+.item p{font-size:12.5px;color:#5C6660;margin:0;}
+.icons{display:flex;gap:10px;align-items:center;justify-content:center;}
+.icons svg{width:28px;height:28px;}
+.doc{background:#FCFBF7;border:1px dashed #CBD9D1;border-radius:8px;font-size:11.5px;color:#5C6660;padding:8px;text-align:left;line-height:1.6;height:86px;overflow:hidden;}
+.c1{background:linear-gradient(140deg,#2E7D5B,#1F5B41);}
+.c2{background:linear-gradient(140deg,#3F7FA6,#2A5C7C);}
+.c3{background:linear-gradient(140deg,#E8843C,#C4661F);}
+.c4{background:linear-gradient(140deg,#6E7FA8,#48567C);}
+.c5{background:linear-gradient(140deg,#4E8C6A,#31614A);}
+.c6{background:linear-gradient(140deg,#B5723A,#8A4E22);}
+</style></head><body>
+<h1>素材准备总览：图片 / 文字 / 数据</h1>
+<div class="sub">素材按类型分文件夹存放，命名统一，随页面调用；图片素材均由 AI 生成或自行绘制。</div>
+<div class="tree">site/ assets/<br>
+├─ images/&nbsp;&nbsp;&nbsp;logo.svg · banner.svg · cover-01~06.png<br>
+├─ icons/&nbsp;&nbsp;&nbsp;&nbsp;search.svg · category.svg · contact.svg · upload.svg<br>
+├─ data/&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;books.json（书名/价格/成色/学院 共 9 条）<br>
+└─ text/&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;intro.txt · category.txt · notice.txt · recommend.txt</div>
+<div class="grid">
+<div class="item"><div class="box" style="background:#E6F1EB"><svg class="mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+<circle cx="32" cy="32" r="30" fill="#E6F1EB" stroke="#2E7D5B" stroke-width="2.5"/>
+<path d="M32 44c-6-4-12-4-14-3V22c3-1 9-1 14 3z" fill="#2E7D5B"/>
+<path d="M32 44c6-4 12-4 14-3V22c-3-1-9-1-14 3z" fill="#3E9270"/>
+<path d="M32 25c0-6 4-9 8-10-1 6-4 9-8 10z" fill="#E8843C"/>
+<path d="M32 44V25" stroke="#F7F4EC" stroke-width="1.6"/>
+</svg></div><p>网站 Logo（SVG）</p></div>
+<div class="item"><div class="box" style="background:linear-gradient(100deg,#FBF8F1,#EAF2ED)"><svg viewBox="0 0 200 86" style="width:100%;height:100%"><rect x="96" y="10" width="70" height="58" rx="4" fill="#F3E4C6" stroke="#D9C9A8"/><path d="M131 10v58M96 39h70" stroke="#D9C9A8"/><rect x="70" y="56" width="46" height="9" rx="2" fill="#2E7D5B"/><rect x="66" y="45" width="52" height="9" rx="2" fill="#E8843C"/><rect x="72" y="34" width="42" height="8" rx="2" fill="#F7F4EC" stroke="#D9C9A8"/></svg></div><p>首页横幅背景图</p></div>
+<div class="item"><div class="box"><div class="icons"><svg viewBox="0 0 24 24" fill="none" stroke="#2E7D5B" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2E7D5B" stroke-width="2" stroke-linecap="round"><rect x="3.5" y="4" width="7" height="7" rx="2"/><rect x="13.5" y="4" width="7" height="7" rx="2"/><rect x="3.5" y="13" width="7" height="7" rx="2"/><rect x="13.5" y="13" width="7" height="7" rx="2"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2E7D5B" stroke-width="2" stroke-linecap="round"><path d="M20 12a8 8 0 1 1-3.2-6.4"/><path d="M20 4v5h-5"/><path d="M6 20l-2 2v-4"/><path d="M4 12h9"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2E7D5B" stroke-width="2" stroke-linecap="round"><path d="M12 16V5"/><path d="M7 10l5-5 5 5"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg></div></div><p>功能图标 4 枚</p></div>
+<div class="item"><div class="box" style="padding:6px"><div class="doc">{ "title":"数据结构（C语言版）",<br>"price":20,<br>"cond":"7成新",<br>"college":"计算机学院" }</div></div><p>书籍数据表 JSON</p></div>
+</div>
+<div class="grid" style="grid-template-columns:repeat(6,1fr);margin-top:14px">
+<div class="item"><div class="box c1" style="height:66px;border-radius:7px"><span style="color:#fff;font-size:10.5px;padding:0 6px;text-align:center;line-height:1.4">高等数学（第七版</span></div><p>封面占位 1</p></div><div class="item"><div class="box c2" style="height:66px;border-radius:7px"><span style="color:#fff;font-size:10.5px;padding:0 6px;text-align:center;line-height:1.4">大学英语综合教程</span></div><p>封面占位 2</p></div><div class="item"><div class="box c3" style="height:66px;border-radius:7px"><span style="color:#fff;font-size:10.5px;padding:0 6px;text-align:center;line-height:1.4">数据结构（C语言</span></div><p>封面占位 3</p></div><div class="item"><div class="box c4" style="height:66px;border-radius:7px"><span style="color:#fff;font-size:10.5px;padding:0 6px;text-align:center;line-height:1.4">中国近现代史纲要</span></div><p>封面占位 4</p></div><div class="item"><div class="box c5" style="height:66px;border-radius:7px"><span style="color:#fff;font-size:10.5px;padding:0 6px;text-align:center;line-height:1.4">线性代数（第六版</span></div><p>封面占位 5</p></div><div class="item"><div class="box c6" style="height:66px;border-radius:7px"><span style="color:#fff;font-size:10.5px;padding:0 6px;text-align:center;line-height:1.4">平凡的世界（全三</span></div><p>封面占位 6</p></div>
+</div></body></html>
